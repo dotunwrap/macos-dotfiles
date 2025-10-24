@@ -1,0 +1,60 @@
+spacing = 1
+padding = 0
+hide_ascii = false
+prefer_small_ascii = true
+separator = ""
+key_color = "#b8bb26"  # bright green for keys
+separator_color = "#928374"  # gray separator
+
+[palette]
+type = "Dark"
+glyph = "■ "
+visible = true
+
+[bar]
+glyph = "─"
+symbol_open = "("
+symbol_close = ")"
+visible = true
+hide_delimiters = false
+
+[box]
+title = "macchina"
+border = "rounded"
+visible = true
+
+[box.inner_margin]
+x = 2
+y = 1
+
+# Custom ASCII (optional). Provide your own file path or leave commented.
+# [custom_ascii]
+# color = "#d3869b"
+# path = "~/ascii/your_logo"
+
+[randomize]
+key_color = false
+separator_color = false
+pool = "base"
+
+[keys]
+host = "Host"
+kernel = "Kernel"
+os = "OS"
+machine = "Machine"
+de = "DE"
+wm = "WM"
+distro = "Distro"
+terminal = "Term"
+shell = "Shell"
+packages = "Packages"
+uptime = "Uptime"
+local_ip = "Local IP"
+memory = "Memory"
+battery = "Battery"
+backlight = "Brightness"
+resolution = "Resolution"
+cpu = "CPU"
+cpu_load = "CPU %"
+gpu = "GPU"
+disk_space = "Disk Space"
