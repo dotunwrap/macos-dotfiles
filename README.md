@@ -1,0 +1,14 @@
+# Required software
+- yazi
+- wezterm
+- sketchybar
+- jankyborders
+- aerospace
+- btop
+- zsh
+    - antidote
+- fzf
+- neovim
+- starship
+- calcure
+- ncspot
